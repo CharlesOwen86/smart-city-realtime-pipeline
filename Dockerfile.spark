@@ -1,0 +1,7 @@
+FROM bitnamilegacy/spark:3.5.1
+
+USER root
+RUN pip install --no-cache-dir pandas==2.2.3 pyarrow==18.1.0 python-dotenv==1.0.1
+WORKDIR /opt/spark-work
+ENV PYTHONPATH=/opt/spark-work
+USER 1001

@@ -1,0 +1,10 @@
+{
+  "id": "emerg-event-1",
+  "device_id": "veh-001",
+  "incident_id": "inc-100",
+  "type": "accident",
+  "timestamp": "2026-12-09T18:00:00Z",
+  "location": "51.507400,-0.127800",
+  "status": "reported",
+  "description": "accident reported near 51.507400,-0.127800"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "gps-event-1",
+  "device_id": "veh-001",
+  "timestamp": "2026-12-09T18:00:00Z",
+  "speed": 12.5,
+  "direction": "NW",
+  "vehicle_type": "private"
+}

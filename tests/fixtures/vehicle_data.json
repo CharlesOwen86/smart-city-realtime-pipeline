@@ -1,0 +1,12 @@
+{
+  "id": "veh-event-1",
+  "device_id": "veh-001",
+  "timestamp": "2026-12-09T18:00:00Z",
+  "location": "51.507400,-0.127800",
+  "speed": 12.5,
+  "direction": "NW",
+  "make": "Toyota",
+  "model": "Prius",
+  "year": 2021,
+  "fuel_type": "hybrid"
+}

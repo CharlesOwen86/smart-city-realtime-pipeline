@@ -1,0 +1,8 @@
+{
+  "id": "traffic-event-1",
+  "device_id": "veh-001",
+  "camera_id": "cam-5150--12",
+  "location": "51.507400,-0.127800",
+  "timestamp": "2026-12-09T18:00:00Z",
+  "snapshot": "s3://smart-city-lake/cameras/cam-5150--12/traffic-event-1.jpg"
+}

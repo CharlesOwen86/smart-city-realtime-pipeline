@@ -1,0 +1,23 @@
+# Copy to terraform.tfvars (gitignored) and fill in account-specific values.
+#   cp terraform/terraform.tfvars.example terraform/terraform.tfvars
+
+aws_region   = "us-east-1"
+project_name = "smart-city"
+environment  = "dev"
+
+# Leave empty to let Terraform generate a unique bucket name.
+bucket_name = ""
+
+glue_database     = "smart_city_catalog"
+glue_crawler_name = "smart-city-topics-crawler"
+
+enable_redshift = false
+
+# Required when enable_redshift is true.
+vpc_id     = "vpc-xxxxxxxx"
+subnet_ids = ["subnet-aaa", "subnet-bbb"]
+
+redshift_database       = "analytics"
+redshift_admin_username = "smartcityadmin"
+# redshift_admin_password = "set-in-tfvars-or-TF_VAR_redshift_admin_password"
+redshift_base_capacity  = 8
